@@ -52,6 +52,17 @@ summary { cursor:pointer; color:var(--accent); font-weight:600; }
 .reading-page .section { padding-top:2.5rem; }
 .blog-post { max-width:76ch; }
 .blog-post h2 { margin-top:2rem; }
+.blog-post blockquote {
+  margin:1.75rem 0;
+  padding:1.25rem clamp(1rem,3vw,1.75rem);
+  border-left:4px solid var(--brand);
+  border-radius:0 6px 6px 0;
+  background:var(--wash);
+  color:var(--ink);
+  font-size:1.05em;
+  line-height:1.8;
+}
+.blog-post blockquote > :last-child { margin-bottom:0; }
 .post-list { display:grid; gap:1.5rem; margin-top:1.5rem; }
 .post-list-item { border-bottom:1px solid var(--line); padding-bottom:1.5rem; }
 footer { color:var(--muted); font-size:.85rem; }
