@@ -18,7 +18,7 @@ The team had studied Airbnb listings in Barcelona. Its analysis could help the o
 
 Very little, the students concluded. They’d have to do much of the work again.
 
-I liked that answer. When I received the NAIRR AI Education Fellowship, I’d been imagining what students might do with access to more computing power. The Barcelona team gave me a much more concrete question to think about. **How much of a semester’s work could travel to a second city?**
+I liked that answer. When I received the [NAIRR AI Education Fellowship](https://www.unomaha.edu/college-of-information-science-and-technology/news/2026/04/uno-faculty-named-to-inaugural-nsf-fellowship-advancing-access-to-ai-education-nationwide.php), I’d been imagining what students might do with access to more computing power. The Barcelona team gave me a much more concrete question to think about. **How much of a semester’s work could travel to a second city?**
 
 ## What I asked students to imagine
 
