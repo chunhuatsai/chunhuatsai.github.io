@@ -11,6 +11,9 @@ layout: default
       {% if page.categories %}
         · {{ page.categories | join: ", " }}
       {% endif %}
+      <span id="busuanzi_container_page_pv" style="display:none" title="Page views counted by Busuanzi since this counter was enabled. Repeat visits are included.">
+        · <span id="busuanzi_value_page_pv"></span> views
+      </span>
     </p>
 
     {{ content }}
@@ -18,3 +21,5 @@ layout: default
     <p class="mt-5"><a href="{{ '/blog/' | relative_url }}">Back to all posts</a></p>
   </article>
 </main>
+
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
