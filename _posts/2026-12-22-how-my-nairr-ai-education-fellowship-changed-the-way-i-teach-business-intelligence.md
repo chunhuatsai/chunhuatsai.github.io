@@ -4,70 +4,84 @@ title: "How My NAIRR AI Education Fellowship Changed the Way I Teach Business In
 date: 2026-12-22 00:00:00 -0600
 categories: [teaching, reflection]
 tags: [nairr, ai-education, business-intelligence, reproducibility]
-description: "How the NAIRR AI Education Fellowship reshaped my approach to teaching business intelligence, from small datasets to checking AI-assisted analyses."
-excerpt: "A reflection on three moments from my Fall 2026 Business Intelligence class that changed what I want students to learn about data, computing, and handing an analysis to someone else."
+description: "How five student projects and a companion proposal reshaped my approach to teaching business intelligence through the NAIRR AI Education Fellowship."
+excerpt: "What would it take to bring a class project to another city, another retailer or another year? My students had some surprisingly practical answers."
 ---
 
 **Chun-Hua Tsai · University of Nebraska at Omaha**
 
-When I received the NAIRR AI Education Fellowship, I started planning what my students could do with access to more computing power. By the time I finished reading the final projects from my Fall 2026 Business Intelligence (BI) class, I was thinking about how much I could teach with three rows of data.
+*What would it take to bring a class project to another city, another retailer or another year? My students had some surprisingly practical answers.*
 
-That surprised me. I’d spent much of the semester asking students to think bigger.
+Toward the end of my Fall 2026 Business Intelligence (BI) class, I asked students to imagine expanding their final projects to a national scale. One team imagined a property owner with rentals in just two cities.
+
+The team had studied Airbnb listings in Barcelona. Its analysis could help the owner understand how neighborhood, room type and property features related to guest ratings there. But the owner also had properties in Paris. What could the team tell them about those?
+
+Very little, the students concluded. They’d have to do much of the work again.
+
+I liked that answer. When I received the NAIRR AI Education Fellowship, I’d been imagining what students might do with access to more computing power. The Barcelona team gave me a much more concrete question to think about. **How much of a semester’s work could travel to a second city?**
+
+## What I asked students to imagine
 
 The [National Artificial Intelligence Research Resource (NAIRR)](https://www.nsf.gov/focus-areas/si/nairr) is an initiative led by the U.S. National Science Foundation that gives educators and researchers access to computing power, data, AI tools and expertise. Through NAIRR, my class received approval to use Vocareum, an online workspace where students can keep their calculations, charts and explanations together in a document called a notebook.
 
-I wanted the fellowship to influence the questions students asked about their own work. In my BI class, students start with a business decision, work with public data and make a recommendation. For the final report, I added a question that asked them to look beyond the business they’d spent the semester studying.
+I made NAIRR part of the final written project. Once students had analyzed public data and made a business recommendation, I asked them to revisit the limits of their work. What would they need to study more places over a longer period? Which NAIRR resources would help? How would another team check their results?
 
-**If an organization wanted to use your analysis across the country, what would have to change before you’d recommend it?**
+The students drew on problems they had encountered during the semester to propose how they might use NAIRR next. Reading the five reflections, I kept looking for the point where each team thought its current approach would become difficult to sustain.
 
-I asked students to explore what NAIRR offered and explain which resources would help them make that leap. The national projects were hypothetical. The difficulties students drew on were familiar from months of working with the data. As I read across five projects, I kept coming back to three moments that made me reconsider what I want students to learn.
+## What could travel from Barcelona to Paris?
 
-## The rental with no reviews
+The Barcelona team considered two ways the property owner’s needs might grow. The obvious one was adding Paris. The other was staying in Barcelona and asking for an updated analysis every month.
 
-In the short-term rental work, different ways of counting reviews and drawing neighborhood boundaries had produced conflicting results within a single city. I found myself wondering how a property manager reading a national report would ever spot those differences.
+That second request changed the kind of work the students imagined doing. Each time Inside Airbnb released new data, the team would need to bring in the latest listings and repeat the analysis. The students proposed using a shared NAIRR workspace to keep the data and analytical tools together so teammates could update the results. Over time, they wanted to explore whether a model trained on earlier listings could predict how a property might be rated.
 
-That’s where the three rows of data come in. Imagine three rental properties. One has six reviews, one has three and one has none. Across all three properties, the average is three reviews. Leave out the property with no reviews and the average rises to four and a half.
+The Denver team started with 4,939 listings and came to a related conclusion about cost. In a single city, the students could follow an interesting lead, try another calculation and see where it took them without worrying about an additional bill. Across U.S. rental markets, they expected to make decisions about storage and processing costs much earlier. They pointed to [NAIRR Sandbox Workspaces](https://ndp.nairrpilot.org/welcome) as a place to experiment with predicting rental performance across markets.
 
-A regional manager could open Monday’s report and see a 50% increase. Nobody had to write a single new review.
+I’d like to put those two proposals side by side in class. If the Barcelona owner had enough time and money for one next step, would a fresh report every month be more useful than a first look at Paris? I’d want students to make that case before deciding how much computing time to request.
 
-What interests me is how easy it would be for two people to defend their calculations. A manager trying to understand the experience of properties that have received feedback might reasonably focus on those properties. A manager worried about new listings struggling to attract their first review would want to know exactly which ones disappeared from the report.
+## Would a review count mean the same thing in every city?
 
-I’d like to put those three rentals into a Vocareum notebook and give every team a copy before they compare cities. I’d ask them to show which properties their calculation includes and write one sentence explaining whose decision it serves. A manager could read that sentence, check the arithmetic and decide whether the comparison was fair before adopting another office’s strategy.
+The Bangkok team had already encountered a problem that more computing power alone couldn’t solve. During an earlier phase of the project, differences in how the team measured reviews and calculated distance had produced inconsistent results.
 
-I went into the fellowship thinking about the size of the datasets students could work with. I came away with a new appreciation for a dataset small enough that everyone in the room can question it.
+One finding shows why those choices mattered. More than 15 kilometers from central Bangkok, private rooms averaged more reviews than entire homes and apartments over a 12-month period. Yet only **34% of private rooms** received a review, compared with **41% of entire homes and apartments**. A few private rooms with exceptionally high counts helped pull up the average. A host waiting for a first review might find the percentages more useful.
 
-## Ten minutes before the concert ends
+The students proposed comparing rental markets across several U.S. cities and years. They pictured a process that would automatically collect and prepare new files, with shared notebooks in Vocareum so teams could apply the same calculations. They also identified Jetstream2, a cloud computing resource, as an option for processing larger collections of records. Keeping a history of changes to the analysis would let teams track down why two results differed before publishing them.
 
-One detail in the transportation work gave me pause. The analysis covered nearly 49 million taxi trips in a single year, yet the students reported that their existing tools answered most questions in seconds. If I were going to ask them to justify a request for more computing power, I owed them a good reason to consider it.
+Then the team took the idea a step further. With access to AI models, they could explore patterns in the text of guest reviews. That would give property managers a chance to learn what guests were talking about in different markets alongside how often they left feedback.
 
-So I started imagining a dispatcher on a rainy evening. A concert is about to end. Should the dispatcher move drivers from the train station to the venue?
+That last idea is the one I’d pursue first. I’d ask students to read a small sample of reviews themselves, compare their interpretation with the model’s and talk through the disagreements. I’d want to hear what they would feel comfortable telling a host after that exercise.
 
-We could spend quite a bit of computing time exploring that question. Through [NAIRR’s classroom program](https://nsf-gov-resources.nsf.gov/files/NAIRR-2-Year-Progress-Update.pdf?VersionId=rPBRmrQGywlcbucdkNLSHgOWcYlUV1ZT#page=22), I could request access to [Jetstream2](https://docs.jetstream-cloud.org/overview/architecture/), which would let us run many tests on remote computers. I’d like to replay past concert nights, giving students only the information a dispatcher could have known ten minutes before each show ended.
+## Half a million transactions, one retailer
 
-Would a forecast using weather and event schedules have helped them place drivers more effectively than looking at demand at the same hour a week earlier? How often would the two approaches have led them to make different decisions?
+The retail team used Python in Kaggle to analyze 541,909 transaction records. Its existing tools handled the job. Customers came from several countries, but every transaction came from one retailer. The students wanted to know whether customers returned at similar rates across different retailers, regions and product categories.
 
-That second question is the one I’d take into a meeting with a company selling forecasting software. I’d ask the company to walk me through a night when its forecast would have changed where I sent drivers. Then I’d want to see what happened to wait times at both locations. It’s easy to look successful at the concert if nobody checks the line at the train station.
+They had a precise definition to start with. A repeat customer needed at least two distinct, valid invoices. The difficulty was carrying that rule into another company’s records. Retailers could use different product codes, customer identifiers and transaction formats. Before comparing retention rates, the analysts would have to agree on how to turn those records into a purchase history.
 
-## The mistake everyone could repeat
+The team considered storing and processing the files through Amazon Web Services via CloudBank. It also identified [Purdue’s Anvil notebook service](https://www.rcac.purdue.edu/anvil/anvilnairr/Rstudi_Jupyter) as an example of how analysts could share the steps they used to clean the records and check each other’s calculations. The students pointed out that some tools would require separate computing and storage arrangements. They would also need permission from each retailer and a plan to protect customer information.
 
-The taxi work also gave me a reason to rethink something I value about shared notebooks. They make it easy for someone else to run an analysis and get the same answer. What if everyone gets the same wrong answer?
+I appreciated how much of that reflection was about the work that comes before a chart. If a marketing director asked why customers appeared more loyal to one retailer, I’d want my students to be able to show how both companies counted a return visit before recommending a loyalty campaign.
 
-An AI assistant had helped write a database query in SQL, a language used to ask questions of data. A filter in the query referred to a taxi zone by a name that didn’t exist in the database. The query ran, the filter had no effect and the numbers looked plausible. Someone caught the mistake by calculating a key figure a second way.
+## Could a taxi forecast learn from past holidays?
 
-I keep thinking about how easily that query could have become part of a weekly report. After a few weeks, would anyone still be asking which trips the filter removed?
+The New York City taxi project began with nearly 49 million yellow taxi trip records from 2025. The team reported that its classroom tools answered most questions in under two seconds. So where would access to a larger system make a difference?
 
-In a future class, I’d ask students to build a check into the Vocareum notebook before it draws the chart. The notebook could look for the requested name in [New York City’s official taxi zone list](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) and stop with a warning if it couldn’t find it. A colleague could then use the zone’s official number to count the trips independently.
+The clearest opportunity came from the weeks the forecast missed. To estimate trips for a particular hour, the team averaged that same hour over the previous four weeks. Across the ten pickup zones with the most revenue, actual trips fell **20% below forecast during Thanksgiving week** and **35% below forecast during Christmas week**.
 
-Even a manager who has never written SQL could take part in that review. I’d deliberately misspell a location and ask the analyst to show me what happens. I’d learn a lot from seeing whether the report warns us or quietly produces another chart.
+The team proposed bringing together several years of trips, weather records and event calendars, eventually expanding to other cities. With access to larger computing systems through NAIRR, analysts could prepare the records and train separate forecasting models for different pickup zones. A fleet manager could then compare staffing plans based on recent weeks with plans that also accounted for the holiday calendar.
 
-## What I’ll ask students to hand over
+A companion proposal went back to the first day of the project. Instead of downloading twelve monthly files, each analyst could start with the same documented copy of the data. Everyone would have an individual login, a record of the queries they ran and a notebook with the same software versions. The proposal called for a small campus support team to help with account setup and requests for computing time. It also suggested measuring how long students spent getting started and how often someone else could rerun their work.
 
-Next time I teach BI, I’d like to have teams exchange notebooks before their final presentations. Each team would get the data, the calculations and one recommendation. The original authors would have to resist the urge to explain.
+The team had good reason to care about leaving a record of its work. An AI-generated database filter had used a location label that didn’t exist. It ran without an error. An independent calculation exposed a difference of 840 trips, which the team traced to two location codes. The final forecast table contained only valid zones. The companion proposal recommended making an independent check of key figures part of the grade.
 
-I’m curious about the first question the receiving team would want to ask. *Where’s the file? Why did you leave out those properties? How do you know the filter worked?* Each question tells me something different about what I need to teach, and I might miss all three during a polished presentation.
+Of all the suggestions I read, that’s the one I can act on most quickly. I can ask students to show how they checked a number long before they need a larger computer.
 
-That’s the change I trace most directly to the fellowship. Asking students to imagine their work traveling across the country got me thinking about the much shorter trip across the classroom. I want to see what happens when a recommendation reaches someone who wasn’t there when the team made all those small decisions along the way.
+## What I’ll take into my next BI class
+
+One suggestion from the taxi proposal has stayed with me. Start with one course, one notebook and a dataset the class already knows. That would give me a chance to see whether the NAIRR workspace actually gives students more time to investigate a business question. I’d also learn who still needs help getting started.
+
+Next time, I’d like to give teams a choice. Add a city, add a year or hand the analysis to another team and see whether they can reproduce it. I’d ask each group to pick one, explain which business decision it would improve and identify the smallest NAIRR experiment that would help them find out.
+
+I keep coming back to that property owner in Barcelona and Paris. I’d be happy if a team could explain which parts of the Barcelona analysis it would reuse, which assumptions it would test again and what it still couldn’t tell the owner. That’s the conversation I hoped the fellowship would open up in my classroom.
 
 ---
 
-*I’ve paraphrased the project findings and omitted student identities. The three rental properties and the concert scenario are illustrations. The notebook exercises and forecasting tests are ideas for a future class.*
+*This reflection draws on five student projects and a companion proposal from my Fall 2026 BI class. I’ve paraphrased the reports and omitted student identities. The resource choices reflect what students explored for future work. Access would depend on availability and approval.*
