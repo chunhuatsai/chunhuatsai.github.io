@@ -33,6 +33,7 @@ permalink: /blog/
               {% if post.categories %}
                 · {{ post.categories | join: ", " }}
               {% endif %}
+              <span data-view-count="{{ post.url | relative_url }}" title="Page views since this counter was enabled; repeat visits included.">· Views: <span data-count-value>—</span></span>
             </p>
             {% if post.tags.size > 0 %}
             <ul class="post-tags" aria-label="Article tags">
