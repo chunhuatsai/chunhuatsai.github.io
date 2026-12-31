@@ -8,6 +8,9 @@ description: "Reflections on 50 introductory graduate inquiries, research fit, f
 excerpt: "After reading 50 graduate inquiries, I found only four generic emails—and a harder question: what can a polished explanation of research fit tell me about how we would work together?"
 ---
 
+**Graduate inquiries and advising · Part 1 of 2.** This reflection looks at graduate inquiries from the faculty side. For the companion article written for prospective students, read [Part 2: Before You Email a Potential PhD Advisor](https://www.cht77.com/blog/before-you-email-a-potential-phd-advisor/).
+{: .article-series}
+
 One of the quiet pleasures of academic life is opening an email from a student I’ve never met and discovering that something I wrote gave them an idea.
 
 To the prospective students who have written to me, **thank you**. I’m grateful for the time you’ve spent reading my work and telling me about yours. I know how much thought can go into that first email, especially when you’re trying to figure out where you might spend the next several years of your life.
@@ -141,3 +144,6 @@ For now, the most useful lesson from those 50 emails is a reminder to myself. Wh
 ---
 
 *About the analysis.* I reviewed the first recorded inquiry in each included exchange. Word counts exclude greetings, signatures, links, and my replies. I counted a paper or study when I could identify it from a title, study name, authorship and topic, or distinctive finding. I counted only explicit references to the CAREER award or project. The generic category reflects my judgment about how specifically the applicant addressed my work. This sample can’t establish who used AI or predict who would succeed in graduate school. I’ve omitted identifying details and quoted no applicant correspondence.
+
+**Continue with Part 2:** [Before You Email a Potential PhD Advisor](https://www.cht77.com/blog/before-you-email-a-potential-phd-advisor/) turns these reflections into suggestions for prospective doctoral students.
+{: .article-series}

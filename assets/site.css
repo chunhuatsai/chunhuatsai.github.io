@@ -186,3 +186,12 @@ footer.bg-light { background:var(--wash)!important; }
 .post-tags a { display:inline-block; padding:.3rem .7rem; border:1px solid var(--line); background:var(--wash); border-radius:999px; font-size:.8rem; text-decoration:none; }
 .post-tags a:hover { background:#E8EEF9; color:var(--hover); border-color:var(--accent); }
 @media (max-width:767px) { .blog-filters { grid-template-columns:1fr 1fr; } .blog-filters .filter-reset { grid-column:auto; align-self:end; } }
+
+.blog-post .article-series {
+  margin:1.5rem 0;
+  padding:1rem 1.25rem;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  background:var(--wash);
+  font-size:1rem;
+}
