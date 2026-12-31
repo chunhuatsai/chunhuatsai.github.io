@@ -42,7 +42,7 @@ I grouped each email according to how specifically the student explained why the
 
 | Type of connection | Result |
 |---|---:|
-| Identified a specific paper, study, or my NSF CAREER project | 19 of 50 (38%) |
+| Identified a specific paper, study, or my NSF [CAREER](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2544010) project | 19 of 50 (38%) |
 | Connected to a relevant topic or question without either reference | 27 of 50 (54%) |
 | Gave a generic reason for contacting me | 4 of 50 (8%) |
 
