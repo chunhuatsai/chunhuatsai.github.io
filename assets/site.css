@@ -52,6 +52,9 @@ summary { cursor:pointer; color:var(--accent); font-weight:600; }
 .reading-page .section { padding-top:2.5rem; }
 .blog-post { max-width:76ch; }
 .blog-post h2 { margin-top:2rem; }
+.blog-post table { width:100%; margin:1.5rem 0; border-collapse:collapse; font-size:1rem; }
+.blog-post th,.blog-post td { padding:.65rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; }
+.blog-post th { background:var(--wash); color:var(--ink); font-weight:650; }
 .blog-post blockquote {
   margin:1.75rem 0;
   padding:1.25rem clamp(1rem,3vw,1.75rem);
