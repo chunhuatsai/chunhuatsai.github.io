@@ -128,6 +128,7 @@ I could start by making it easier to find out whether I’m recruiting, which pr
 I’m also tempted to replace the familiar request to explain research fit with a question I’d genuinely enjoy hearing someone answer.
 
 **What’s something you changed your mind about while working on a project, and what made you change it?**
+{: .reader-question}
 
 I like that question because it leaves room for a small discovery. An undergraduate project, a frustrating day at work, or a conversation with someone who used a system you built could all give us something worth talking about.
 

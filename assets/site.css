@@ -66,6 +66,15 @@ summary { cursor:pointer; color:var(--accent); font-weight:600; }
   line-height:1.8;
 }
 .blog-post blockquote > :last-child { margin-bottom:0; }
+.blog-post .reader-question {
+  margin:1.75rem 0;
+  padding:1.25rem clamp(1rem,3vw,1.75rem);
+  border-left:4px solid #A66B16;
+  border-radius:0 6px 6px 0;
+  background:#FFF7E6;
+  color:#4B3815;
+  line-height:1.8;
+}
 .post-list { display:grid; gap:1.5rem; margin-top:1.5rem; }
 .post-list-item { border-bottom:1px solid var(--line); padding-bottom:1.5rem; }
 footer { color:var(--muted); font-size:.85rem; }
